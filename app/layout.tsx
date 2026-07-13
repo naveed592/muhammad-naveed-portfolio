@@ -35,6 +35,9 @@ export const metadata: Metadata = {
       "Professional SEO Portfolio showcasing Technical SEO, Local SEO and Healthcare SEO projects.",
     images: ["/og-image.png"],
   },
+  verification: {
+  google: "1cERbHBiFWmzqpXx-KO0UrD2yXWgvexuaa5ij7xeDgo",
+},
 };
 
 export default function RootLayout({
