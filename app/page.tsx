@@ -10,6 +10,7 @@ import Experience from "@/sections/Experience";
 import Skills from "@/sections/Skills";
 import Contact from "@/sections/Contact";
 import Footer from "@/sections/Footer";
+import Testimonials from "@/sections/Testimonials";
 
 export default function Home() {
   return (
@@ -18,14 +19,17 @@ export default function Home() {
       <Hero />
       <TrustBar />
       <CaseStudy />
+      <About />
       <Services />
       <Process />
       <Tools />
-      <About />
       <Experience />
       <Skills />
+      
+      <Testimonials />
       <Contact />
       <Footer />
+      
     </>
   );
 }

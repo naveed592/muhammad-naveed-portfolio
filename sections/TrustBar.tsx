@@ -21,7 +21,7 @@ const stats = [
 
 export default function TrustBar() {
   return (
-    <section className="-mt-10 relative z-20">
+    <section className="relative z-20 mt-20">
 
       <Container>
 
