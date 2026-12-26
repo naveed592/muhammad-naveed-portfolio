@@ -1,3 +1,4 @@
+
 import Navbar from "@/components/layout/Navbar";
 import Hero from "@/sections/Hero";
 import TrustBar from "@/sections/TrustBar";
@@ -17,21 +18,48 @@ export default function Home() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <TrustBar />
-      <CaseStudy />
-      <LatestProjects />
-      <About />
-      <Services />
-      <Process />
-      <Tools />
-      <Experience />
-      <Skills />
-      
-      <Testimonials />
-      <Contact />
+
+      <main id="main-content">
+
+        {/* PROFESSIONAL INTRODUCTION */}
+        <Hero />
+
+        {/* TRUST AND CREDIBILITY */}
+        <TrustBar />
+
+        {/* ORIGINAL SEO CASE STUDY */}
+        <CaseStudy />
+
+        {/* LATEST CLIENT PROJECTS */}
+        <LatestProjects />
+
+        {/* CAREER EXPERIENCE */}
+        <Experience />
+
+        {/* SEO EXPERTISE */}
+        <Skills />
+
+        {/* PROFESSIONAL CAPABILITIES */}
+        <Services />
+
+        {/* SEO METHODOLOGY */}
+        <Process />
+
+        {/* PROFESSIONAL TOOLKIT */}
+        <Tools />
+
+        {/* PERSONAL PROFILE */}
+        <About />
+
+        {/* CLIENT FEEDBACK */}
+        <Testimonials />
+
+        {/* HIRING AND COLLABORATION */}
+        <Contact />
+
+      </main>
+
       <Footer />
-      
     </>
   );
 }
