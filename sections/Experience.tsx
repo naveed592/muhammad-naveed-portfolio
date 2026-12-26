@@ -1,19 +1,20 @@
 import Container from "@/components/common/Container";
 
 const experiences = [
+  { company: "Pinetrix", role: "SEO Executive", period: "July 2026 – December 2026", description: "I developed SEO, Local SEO, AEO and GEO strategies for US and Pakistani businesses. I grew website impressions from 115 to nearly 10,000 in about 45 days, earned 453 AI-search appearances, optimized 8 business profiles and worked across 50 AI discovery prompts." },
   {
-    company: "Nobox Idea",
-    role: "SEO Executive",
+    company: "Noboxidea",
+    role: "SEO Intern",
     period: "Jan 2026 - July 2026",
     description:
       "Worked on Technical SEO, On-Page SEO, Off-Page SEO, Local SEO and Healthcare SEO projects for US clients.",
   },
   {
     company: "ViseTech",
-    role: "Junior SEO Executive",
+    role: "SEO Intern",
     period: "Oct 2025 - Dec 2025",
     description:
-      "Worked as a Junior SEO Executive for 3 months, gaining practical experience in Off-Page SEO and basic On-Page SEO, including link building, keyword research, content optimization, and search engine visibility improvements.",
+      "Worked as an SEO intern for 3 months, gaining practical experience in Off-Page SEO and basic On-Page SEO, including link building, keyword research, content optimization, and search engine visibility improvements.",
   },
   {
     company: "Xeven Solutions",
