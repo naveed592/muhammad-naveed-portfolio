@@ -2,6 +2,7 @@ import Navbar from "@/components/layout/Navbar";
 import Hero from "@/sections/Hero";
 import TrustBar from "@/sections/TrustBar";
 import CaseStudy from "@/sections/CaseStudy";
+import LatestProjects from "@/sections/LatestProjects";
 import Services from "@/sections/Services";
 import Process from "@/sections/Process";
 import Tools from "@/sections/Tools";
@@ -19,6 +20,7 @@ export default function Home() {
       <Hero />
       <TrustBar />
       <CaseStudy />
+      <LatestProjects />
       <About />
       <Services />
       <Process />
