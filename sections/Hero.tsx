@@ -7,7 +7,7 @@ import {
   ArrowUpRight,
   ArrowRight,
   Download,
-  Linkedin,
+ ExternalLink,
   MapPin,
   Globe2,
   TrendingUp,
@@ -291,7 +291,7 @@ export default function Hero() {
                     className="flex h-[54px] w-[54px] items-center justify-center rounded-xl border border-white/10 bg-white/[0.04] text-blue-400 transition-all duration-300 hover:-translate-y-1 hover:border-blue-400/40 hover:bg-blue-500/10"
                   >
 
-                    <Linkedin size={21} />
+                   <ExternalLink size={21} />
 
                   </a>
 
