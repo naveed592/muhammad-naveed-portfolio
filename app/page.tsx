@@ -13,6 +13,7 @@ import Skills from "@/sections/Skills";
 import Contact from "@/sections/Contact";
 import Footer from "@/sections/Footer";
 import Testimonials from "@/sections/Testimonials";
+import Container from "@/components/common/Container";
 
 export default function Home() {
   return (
@@ -21,40 +22,41 @@ export default function Home() {
 
       <main id="main-content">
 
-        {/* PROFESSIONAL INTRODUCTION */}
         <Hero />
 
-        {/* TRUST AND CREDIBILITY */}
-        <TrustBar />
-
-        {/* ORIGINAL SEO CASE STUDY */}
-        <CaseStudy />
-
-        {/* LATEST CLIENT PROJECTS */}
         <LatestProjects />
 
-        {/* CAREER EXPERIENCE */}
+        <CaseStudy />
+
         <Experience />
 
-        {/* SEO EXPERTISE */}
         <Skills />
 
-        {/* PROFESSIONAL CAPABILITIES */}
-        <Services />
+        <section
+          id="additional-expertise"
+          className="bg-[#050505] pb-12"
+        >
+          <Container>
+            <details className="overflow-hidden rounded-2xl border border-white/10 bg-[#0c1019]">
+              <summary className="cursor-pointer px-6 py-5 text-base font-semibold text-white transition hover:bg-white/5 sm:px-8">
+                Explore SEO Services, Methodology & Tools
+              </summary>
 
-        {/* SEO METHODOLOGY */}
-        <Process />
+              <div className="border-t border-white/10">
+                <Services />
+                <Process />
+                <Tools />
+              </div>
+            </details>
+          </Container>
+        </section>
 
-        {/* PROFESSIONAL TOOLKIT */}
-        <Tools />
-
-        {/* PERSONAL PROFILE */}
         <About />
 
-        {/* CLIENT FEEDBACK */}
+        <TrustBar />
+
         <Testimonials />
 
-        {/* HIRING AND COLLABORATION */}
         <Contact />
 
       </main>
