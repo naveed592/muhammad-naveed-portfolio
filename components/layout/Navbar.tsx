@@ -19,10 +19,22 @@ const links = [
 ];
 
 const moreLinks = [
-  { name: "SEO Services", href: "#services" },
-  { name: "SEO Methodology", href: "#process" },
-  { name: "Professional Tools", href: "#tools" },
-  { name: "Contact", href: "#contact" },
+  {
+    name: "Services, Process & Tools",
+    href: "#additional-expertise",
+  },
+  {
+    name: "Industries",
+    href: "#industry-experience",
+  },
+  {
+    name: "Testimonials",
+    href: "#testimonials",
+  },
+  {
+    name: "Contact",
+    href: "#contact",
+  },
 ];
 
 const allLinks = [...links, ...moreLinks];
