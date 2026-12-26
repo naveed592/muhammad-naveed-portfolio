@@ -50,9 +50,7 @@ export default function Hero() {
             </h1>
 
             <p className="mt-8 max-w-xl text-lg leading-8 text-gray-400">
-              Helping healthcare businesses and local brands dominate Google
-              through Technical SEO, Local SEO, AI Search Optimization and
-              data-driven SEO strategies that generate measurable growth.
+              I help US and Pakistani businesses improve organic visibility through technical SEO, local search, content strategy and AI search optimization. Based in Lahore, open to SEO Specialist and SEO Executive opportunities.
             </p>
 
             <div className="mt-8 flex flex-wrap gap-3">
@@ -122,11 +120,11 @@ export default function Hero() {
 
                 <StatCard title="Backlinks" value="2000+" />
 
-                <StatCard title="Keywords" value="30+" />
+                <StatCard title="Search impressions in 45 days" value="~10K" />
 
-                <StatCard title="US Projects" value="5+" />
+                <StatCard title="Business profiles managed" value="8" />
 
-                <StatCard title="AI Visibility" value="YES" />
+                <StatCard title="AI search appearances" value="453" />
 
               </div>
 
@@ -175,7 +173,7 @@ export default function Hero() {
                   <div>
 
                     <p className="font-semibold text-white">
-                      Sahara West Urgent Care
+                      Escape With Colors
                     </p>
 
                     <p className="text-sm text-gray-400">
@@ -185,7 +183,7 @@ export default function Hero() {
                   </div>
 
                   <span className="rounded-full bg-green-500/20 px-3 py-1 text-sm text-green-400">
-                    Ranking Growth
+                    547 GBP interactions
                   </span>
 
                 </div>
@@ -195,7 +193,7 @@ export default function Hero() {
                   <div>
 
                     <p className="font-semibold text-white">
-                      RankMD Pro
+                      Pinetrix
                     </p>
 
                     <p className="text-sm text-gray-400">
@@ -215,7 +213,7 @@ export default function Hero() {
                   <div>
 
                     <p className="font-semibold text-white">
-                      Cleveland Psychiatry
+                      Career-wide link building
                     </p>
 
                     <p className="text-sm text-gray-400">
