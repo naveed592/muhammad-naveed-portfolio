@@ -1,6 +1,41 @@
 
 import Container from "@/components/common/Container";
 
+const projectImages: Record<
+  string,
+  { src: string; caption: string }[]
+> = {
+  "Escape With Colors": [
+    { src: "/escape-gbp.png", caption: "GBP Performance" },
+    { src: "/escape-ai-1.png", caption: "ChatGPT Visibility" },
+    { src: "/escape-ai-2.png", caption: "ChatGPT Recommendation" },
+  ],
+  "Pinetrix": [
+    { src: "/pinetrix-ai-1.png", caption: "Google AI Overview" },
+    { src: "/pinetrix-ai-2.png", caption: "Google AI Search Visibility" },
+  ],
+  "Triple H Paving": [
+    { src: "/triple-h-ai-1.png", caption: "ChatGPT Recommendation 1" },
+    { src: "/triple-h-ai-2.png", caption: "ChatGPT Recommendation 2" },
+  ],
+  "Three Crosses Roofing & Restoration": [
+    { src: "/three-crosses-ai-1.png", caption: "ChatGPT Recommendation 1" },
+    { src: "/three-crosses-ai-2.png", caption: "ChatGPT Recommendation 2" },
+  ],
+  "Flo-Lina Pavement Solutions": [
+    { src: "/flo-lina-gbp.png", caption: "GBP Performance" },
+  ],
+  "HeavenPro Cleaning": [
+    { src: "/heavenpro-gbp.jpeg", caption: "GBP Website Clicks" },
+  ],
+  "Learn With Element": [
+    { src: "/learn-element-gbp.jpeg", caption: "GBP Interactions" },
+  ],
+  "Octopus Contractors": [
+    { src: "/octopus-gbp.png", caption: "GBP Website Clicks" },
+  ],
+};
+
 const projects = [
   {
     name: "Escape With Colors",
@@ -134,6 +169,44 @@ export default function LatestProjects() {
               <p className="mt-5 flex-1 leading-7 text-gray-400">
                 {project.description}
               </p>
+ 
+{projectImages[project.name]?.length > 0 && (
+  <div className="mt-6">
+    <h4 className="mb-3 text-sm font-semibold uppercase tracking-wider text-gray-300">
+      Performance Evidence
+    </h4>
+
+    <div className="grid grid-cols-1 gap-3 sm:grid-cols-2">
+      {projectImages[project.name].map((image) => (
+        <a
+          key={image.src}
+          href={image.src}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group/image block overflow-hidden rounded-xl border border-white/10 bg-white/5 transition-all hover:border-blue-500/60"
+        >
+          <div className="flex h-40 items-center justify-center overflow-hidden bg-black/30 p-2">
+            <img
+              src={image.src}
+              alt={`${project.name} - ${image.caption}`}
+              loading="lazy"
+              className="h-full w-full object-contain transition-transform duration-300 group-hover/image:scale-105"
+            />
+          </div>
+
+          <div className="p-3">
+            <p className="text-xs font-medium text-gray-300">
+              {image.caption}
+            </p>
+            <p className="mt-1 text-xs text-blue-400">
+              View Full Screenshot ↗
+            </p>
+          </div>
+        </a>
+      ))}
+    </div>
+  </div>
+)}
 
               <div className="mt-6 flex flex-wrap gap-2">
                 {project.tags.map((tag) => (
