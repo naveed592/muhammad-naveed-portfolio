@@ -79,7 +79,7 @@ export default function Hero() {
   </a>
 
   <a
-    href="/resume/Muhammad-Naveed-SEO-Resume.pdf"
+    href="/resume/Muhammad_Naveed_SEO-updatedCV.pdf"
     target="_blank"
     className="rounded-xl border border-white/10 bg-white/5 px-8 py-4 font-semibold text-white transition-all duration-300 hover:-translate-y-1 hover:bg-white/10"
   >
